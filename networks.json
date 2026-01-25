@@ -1,0 +1,16 @@
+[
+  {
+    "title": "AnyChain Mainnet",
+    "url": "https://anychainscan.com",
+    "group": "Mainnets",
+    "icon": "https://raw.githubusercontent.com/solutionprovider25/anychain-assets/679a9a295981b2d0a9b7445ce1b3d670e82d972d/anychainscan_icon.png",
+    "invertIconInDarkMode": true
+  },
+  {
+    "title": "AnyChain Testnet",
+    "url": "https://testnet.anychainscan.com",
+    "group": "Testnets",
+    "icon": "https://raw.githubusercontent.com/solutionprovider25/anychain-assets/679a9a295981b2d0a9b7445ce1b3d670e82d972d/anychainscan_icon.png",
+    "invertIconInDarkMode": true
+  }
+]

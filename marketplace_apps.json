@@ -2,7 +2,7 @@
   {
     "id": "anychainswap",
     "title": "AnyChain Swap",
-    "external": true,
+    "external": false,
     "internalWallet": false,
     "priority": 1,
     "logo": "https://raw.githubusercontent.com/solutionprovider25/anychain-assets/main/anychainswap_icon.png",
@@ -21,7 +21,7 @@
   {
     "id": "anychainwallet",
     "title": "AnyChain Wallet",
-    "external": true,
+    "external": false,
     "internalWallet": false,
     "priority": 2,
     "logo": "https://raw.githubusercontent.com/solutionprovider25/anychain-assets/main/anychainwallet_icon.png",
@@ -40,7 +40,7 @@
   {
     "id": "anychainpay",
     "title": "AnyChain Pay",
-    "external": true,
+    "external": false,
     "internalWallet": false,
     "priority": 3,
     "logo": "https://raw.githubusercontent.com/solutionprovider25/anychain-assets/main/anychainpay_icon.png",
@@ -59,7 +59,7 @@
   {
     "id": "anychainexchange",
     "title": "AnyChain Exchange",
-    "external": true,
+    "external": false,
     "internalWallet": false,
     "priority": 4,
     "logo": "https://raw.githubusercontent.com/solutionprovider25/anychain-assets/main/excahnge_icon.png",

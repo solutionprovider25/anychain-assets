@@ -1,0 +1,78 @@
+[
+  {
+    "title": "AnyChain",
+    "links": [
+      {
+        "text": "Home",
+        "url": "https://anychain.network"
+      }
+      {
+        "text": "Testnet Explorer",
+        "url": "#"
+      }
+    ]
+  },
+  {
+    "title": "Ecosystem",
+    "links": [
+      {
+        "text": "AnyChain Swap & Bridge",
+        "url": "https://anychain.finance/"
+      },
+      {
+        "text": "AnyChain Wallet",
+        "url": "#"
+      },
+      {
+        "text": "AnyChain Pay",
+        "url": "#"
+      },
+      {
+        "text": "AnyChain Exchange",
+        "url": "#"
+      }
+    ]
+  },
+  {
+    "title": "Community",
+    "links": [
+      {
+        "text": "Documentation",
+        "url": "#"
+      },
+      {
+        "text": "X (Twitter)",
+        "url": "#"
+      },
+      {
+        "text": "Telegram",
+        "url": "#"
+      },
+      {
+        "text": "Discord",
+        "url": "#"
+      }
+    ]
+  },
+  {
+    "title": "Partners",
+    "links": [
+      {
+        "text": "Sourcify",
+        "url": "https://sourcify.dev/",
+        "iconUrl": [
+          "https://raw.githubusercontent.com/blockscout/frontend-configs/refs/heads/main/configs/footer-icons/sourcify.svg",
+          "https://raw.githubusercontent.com/blockscout/frontend-configs/refs/heads/main/configs/footer-icons/sourcify-dark.svg"
+        ]
+      },
+      {
+        "text": "DRPC",
+        "url": "https://drpc.org",
+        "iconUrl": [
+          "https://raw.githubusercontent.com/blockscout/frontend-configs/refs/heads/main/configs/footer-icons/drpc.svg",
+          "https://raw.githubusercontent.com/blockscout/frontend-configs/refs/heads/main/configs/footer-icons/drpc-dark.svg"
+        ]
+      }
+    ]
+  }
+]

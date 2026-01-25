@@ -5,7 +5,7 @@
       {
         "text": "Home",
         "url": "https://anychain.network"
-      }
+      },
       {
         "text": "Testnet Explorer",
         "url": "#"
@@ -75,4 +75,5 @@
       }
     ]
   }
+
 ]

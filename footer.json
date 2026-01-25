@@ -8,7 +8,7 @@
       },
       {
         "text": "Testnet Explorer",
-        "url": "https://anychain.network"
+        "url": "https://testnet.anychainscan.com"
       }
     ]
   },
@@ -17,19 +17,35 @@
     "links": [
       {
         "text": "AnyChain Swap & Bridge",
-        "url": "https://anychain.finance/"
+        "url": "https://anychain.finance/",
+        "iconUrl": [
+            "https://raw.githubusercontent.com/solutionprovider25/anychain-assets/main/anychainswap_icon.png",
+            "https://raw.githubusercontent.com/solutionprovider25/anychain-assets/main/anychainswap_icon.png"
+        ]
       },
       {
         "text": "AnyChain Wallet",
-        "url": "https://anychain.finance/"
+        "url": "https://anychain.network/wallet",
+        "iconUrl": [
+            "https://raw.githubusercontent.com/solutionprovider25/anychain-assets/main/anychainwallet_icon.png",
+            "https://raw.githubusercontent.com/solutionprovider25/anychain-assets/main/anychainwallet_icon.png"
+        ]
       },
       {
         "text": "AnyChain Pay",
-        "url": "https://anychain.finance/"
+        "url": "https://anychain.network/pay",
+        "iconUrl": [
+            "https://raw.githubusercontent.com/solutionprovider25/anychain-assets/main/anychainpay_icon.png",
+            "https://raw.githubusercontent.com/solutionprovider25/anychain-assets/main/anychainpay_icon.png"
+        ]
       },
       {
         "text": "AnyChain Exchange",
-        "url": "https://anychain.finance/"
+        "url": "https://anychain.network/exchange",
+        "iconUrl": [
+            "https://raw.githubusercontent.com/solutionprovider25/anychain-assets/main/excahnge_icon.png",
+            "https://raw.githubusercontent.com/solutionprovider25/anychain-assets/main/excahnge_icon.png"
+        ]
       }
     ]
   },
@@ -38,19 +54,19 @@
     "links": [
       {
         "text": "Documentation",
-        "url": "https://anychain.finance/"
+        "url": "https://docs.anychain.network"
       },
       {
         "text": "X (Twitter)",
-        "url": "https://x.com/"
+        "url": "https://x.com/AnyChain"
       },
       {
         "text": "Telegram",
-        "url": "https://t.me/"
+        "url": "https://t.me/AnyChain"
       },
       {
         "text": "Discord",
-        "url": "https://discord.gg"
+        "url": "https://discord.gg/AnyChain"
       }
     ]
   },
@@ -75,6 +91,4 @@
       }
     ]
   }
-
 ]
-

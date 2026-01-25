@@ -8,7 +8,7 @@
       },
       {
         "text": "Testnet Explorer",
-        "url": "#"
+        "url": "https://anychain.network"
       }
     ]
   },
@@ -21,15 +21,15 @@
       },
       {
         "text": "AnyChain Wallet",
-        "url": "#"
+        "url": "https://anychain.finance/"
       },
       {
         "text": "AnyChain Pay",
-        "url": "#"
+        "url": "https://anychain.finance/"
       },
       {
         "text": "AnyChain Exchange",
-        "url": "#"
+        "url": "https://anychain.finance/"
       }
     ]
   },
@@ -38,19 +38,19 @@
     "links": [
       {
         "text": "Documentation",
-        "url": "#"
+        "url": "https://anychain.finance/"
       },
       {
         "text": "X (Twitter)",
-        "url": "#"
+        "url": "https://x.com/"
       },
       {
         "text": "Telegram",
-        "url": "#"
+        "url": "https://t.me/"
       },
       {
         "text": "Discord",
-        "url": "#"
+        "url": "https://discord.gg"
       }
     ]
   },
@@ -77,3 +77,4 @@
   }
 
 ]
+
